@@ -1,3 +1,28 @@
-<header>
-  <div><h2>C</h2></div>
+<header class="header" 
+(mouseenter)="isOpenned=true" 
+(mouseleave)="isOpenned=false"
+[ngClass]="{'header--openned': isOpenned}"
+>
+    <h2 class="header__logo">
+      C
+      @if(isOpenned) {
+        <span class="header__logo__sub">to-do</span>
+      }
+    </h2>
+    <nav 
+      class="header__nav"
+      [ngClass]="{'header__nav--openned': isOpenned}"
+    >
+
+      @for(link of pageList; track link.id) {
+
+        <a class="header__nav__link" [routerLink]="link.link">
+          <mat-icon>{{link.iconName}}</mat-icon>
+          @if(isOpenned) {
+            {{link.label}}
+          }
+        </a>
+      }
+    </nav>
 </header>
+
