@@ -15,5 +15,12 @@
   &__button {
     background-color: transparent;
     border: none;
+    mat-icon {
+      transform: scale(1.5);
+    }
+  }
+
+  @media (min-width: 720px) {
+    display: none
   }
 }
