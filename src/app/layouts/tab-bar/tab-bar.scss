@@ -1,0 +1,19 @@
+.tab-bar {
+  background-color: rgba(255, 255, 255, 0.603);
+  display: flex;
+  justify-content: space-around;
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  padding: 16px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 8px black;
+  border-radius: 24px;
+
+  &__button {
+    background-color: transparent;
+    border: none;
+  }
+}
